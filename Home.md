@@ -1,0 +1,1 @@
+Välkommen till Migas Wiki!
